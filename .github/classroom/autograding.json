@@ -1,0 +1,514 @@
+{
+  "tests": [
+    {
+      "name": "Test 1: Display empty list",
+      "setup": "",
+      "run": "./PA11 1",
+      "input": "",
+      "output": "Test Case 1: Displaying empty list: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 2: Append 10 to list",
+      "setup": "",
+      "run": "./PA11 2",
+      "input": "",
+      "output": "Test Case 2: Appending 10 to list: 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 3: Append 20 to list",
+      "setup": "",
+      "run": "./PA11 3",
+      "input": "",
+      "output": "Test Case 3: Appending 20 to list: 10 -> 20 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 4: Remove head",
+      "setup": "",
+      "run": "./PA11 4",
+      "input": "",
+      "output": "Test Case 4: Removing the head: 20 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 5: Remove head again",
+      "setup": "",
+      "run": "./PA11 5",
+      "input": "",
+      "output": "Test Case 5: Removing the head: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 6: Add multiple elements",
+      "setup": "",
+      "run": "./PA11 6",
+      "input": "",
+      "output": "Test Case 6: Adding elements 5, 20, 50, and 2 to a blank LinkedList: 5 -> 20 -> 50 -> 2 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 7: Memory leak test (delete list)",
+      "setup": "",
+      "run": "valgrind --leak-check=full --error-exitcode=1 ./PA11 7",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 8: Prepend to empty list",
+      "setup": "",
+      "run": "./PA11 8",
+      "input": "",
+      "output": "Test Case 8: Prepending 30 to empty list (that has been created new): 30 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 9: Prepend to non-empty list",
+      "setup": "",
+      "run": "./PA11 9",
+      "input": "",
+      "output": "Test Case 9: Prepending 40 to list: 40 -> 30 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 10: Remove head from multiple elements",
+      "setup": "",
+      "run": "./PA11 10",
+      "input": "",
+      "output": "Test Case 10: Removing the head from a list with multiple elements: 30 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 11: Remove head from single element",
+      "setup": "",
+      "run": "./PA11 11",
+      "input": "",
+      "output": "Test Case 11: Removing the head from a list with one element: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 12: Remove head from empty list",
+      "setup": "",
+      "run": "./PA11 12",
+      "input": "",
+      "output": "Test Case 12: Removing head from an empty list: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 13: Append and remove head",
+      "setup": "",
+      "run": "./PA11 13",
+      "input": "",
+      "output": "Test Case 13: Appending items and then removing head: 70 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 14: Remove non-existing item",
+      "setup": "",
+      "run": "./PA11 14",
+      "input": "",
+      "output": "Test Case 14: Removing non-existing item from non-empty list: Removed: 0 | List: 70 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 15: Remove existing item",
+      "setup": "",
+      "run": "./PA11 15",
+      "input": "",
+      "output": "Test Case 15: Removing existing item from non-empty list: Removed: 1 | List: 80 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 16: Remove from empty list",
+      "setup": "",
+      "run": "./PA11 16",
+      "input": "",
+      "output": "Test Case 16: Removing from an empty list: Removed: 0 | List: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 17: Insert after non-existing item",
+      "setup": "",
+      "run": "./PA11 17",
+      "input": "",
+      "output": "Test Case 17: Inserting after non-existing item in non-empty list: 90 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 18: Insert after existing item",
+      "setup": "",
+      "run": "./PA11 18",
+      "input": "",
+      "output": "Test Case 18: Inserting after existing item in non-empty list: 90 -> 120 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 19: Append negative number",
+      "setup": "",
+      "run": "./PA11 19",
+      "input": "",
+      "output": "Test Case 19: Appending -5 to an empty list: -5 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 20: Append zero",
+      "setup": "",
+      "run": "./PA11 20",
+      "input": "",
+      "output": "Test Case 20: Appending 0 to an empty list: 0 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 21: Prepend negative number",
+      "setup": "",
+      "run": "./PA11 21",
+      "input": "",
+      "output": "Test Case 21: Prepending -10 to an empty list: -10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 22: Prepend zero",
+      "setup": "",
+      "run": "./PA11 22",
+      "input": "",
+      "output": "Test Case 22: Prepending 0 to an empty list: 0 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 23: Remove from empty list",
+      "setup": "",
+      "run": "./PA11 23",
+      "input": "",
+      "output": "Test Case 23: Removing from an empty list: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 24: Insert after non-existing in empty list",
+      "setup": "",
+      "run": "./PA11 24",
+      "input": "",
+      "output": "Test Case 24: Inserting after non-existing item in an empty list: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 25: Reverse empty list",
+      "setup": "",
+      "run": "./PA11 25",
+      "input": "",
+      "output": "Test Case 25: Reversing an empty list: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 26: Reverse single element",
+      "setup": "",
+      "run": "./PA11 26",
+      "input": "",
+      "output": "Test Case 26: Reversing a list with one element: 42 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 27: Reverse two elements",
+      "setup": "",
+      "run": "./PA11 27",
+      "input": "",
+      "output": "Test Case 27: Reversing a list with two elements: 20 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 28: Reverse multiple elements",
+      "setup": "",
+      "run": "./PA11 28",
+      "input": "",
+      "output": "Test Case 28: Reversing a list with multiple elements: 9 -> 7 -> 5 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 29: Insert after head (single element)",
+      "setup": "",
+      "run": "./PA11 29",
+      "input": "",
+      "output": "Test Case 29: Inserting after head in a list with one element: 50 -> 60 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 30: Insert after head (multiple elements)",
+      "setup": "",
+      "run": "./PA11 30",
+      "input": "",
+      "output": "Test Case 30: Inserting after head in a list with multiple elements: 30 -> 35 -> 40 -> 50 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 31: Insert after non-existing (multiple elements)",
+      "setup": "",
+      "run": "./PA11 31",
+      "input": "",
+      "output": "Test Case 31: Inserting after non-existing item in a list with multiple elements: 10 -> 20 -> 30 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 32: Insert after last element",
+      "setup": "",
+      "run": "./PA11 32",
+      "input": "",
+      "output": "Test Case 32: Inserting after the last element in a list with multiple elements: 5 -> 15 -> 25 -> 35 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 33: Remove non-existing from empty",
+      "setup": "",
+      "run": "./PA11 33",
+      "input": "",
+      "output": "Test Case 33: Removing non-existing item from an empty list: Removed: 0 | List: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 34: Remove non-existing (single element)",
+      "setup": "",
+      "run": "./PA11 34",
+      "input": "",
+      "output": "Test Case 34: Removing non-existing item from a list with one element: Removed: 0 | List: 5 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 35: Remove non-existing (multiple elements)",
+      "setup": "",
+      "run": "./PA11 35",
+      "input": "",
+      "output": "Test Case 35: Removing non-existing item from a list with multiple elements: Removed: 0 | List: 10 -> 20 -> 30 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 36: Remove head (single element)",
+      "setup": "",
+      "run": "./PA11 36",
+      "input": "",
+      "output": "Test Case 36: Removing the head from a list with one element: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 37: Remove head (multiple elements)",
+      "setup": "",
+      "run": "./PA11 37",
+      "input": "",
+      "output": "Test Case 37: Removing the head from a list with multiple elements: 10 -> 15 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 38: Remove last element",
+      "setup": "",
+      "run": "./PA11 38",
+      "input": "",
+      "output": "Test Case 38: Removing the last element from a list with multiple elements: 5 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 39: Remove only element",
+      "setup": "",
+      "run": "./PA11 39",
+      "input": "",
+      "output": "Test Case 39: Removing the only element from a list: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 40: Remove from identical elements",
+      "setup": "",
+      "run": "./PA11 40",
+      "input": "",
+      "output": "Test Case 40: Removing the last item from a list with multiple identical elements: 5 -> 5 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 41: Remove from list with duplicates",
+      "setup": "",
+      "run": "./PA11 41",
+      "input": "",
+      "output": "Test Case 41: Removing an item from a list with multiple identical elements: 20 -> 10 -> 30 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 42: Remove leaving some duplicates",
+      "setup": "",
+      "run": "./PA11 42",
+      "input": "",
+      "output": "Test Case 42: Removing an item from a list with multiple identical elements, leaving some: 20 -> 10 -> 30 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 43: Remove all identical elements",
+      "setup": "",
+      "run": "./PA11 43",
+      "input": "",
+      "output": "Test Case 43: Removing an item from a list with multiple identical elements, all removed: 10 -> 10 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 44: Insert after non-existing (identical elements)",
+      "setup": "",
+      "run": "./PA11 44",
+      "input": "",
+      "output": "Test Case 44: Inserting after non-existing item in a list with multiple identical elements: 10 -> 10 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 45: Insert after last (identical elements)",
+      "setup": "",
+      "run": "./PA11 45",
+      "input": "",
+      "output": "Test Case 45: Inserting after the last item in a list with multiple identical elements: 10 -> 20 -> 10 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 46: Insert after first (identical elements)",
+      "setup": "",
+      "run": "./PA11 46",
+      "input": "",
+      "output": "Test Case 46: Inserting after the first item in a list with multiple identical elements: 10 -> 20 -> 10 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 47: Insert after all identical elements",
+      "setup": "",
+      "run": "./PA11 47",
+      "input": "",
+      "output": "Test Case 47: Inserting after an item in a list with multiple identical elements, all updated: 10 -> 20 -> 10 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 48: Insert after non-existing (all identical)",
+      "setup": "",
+      "run": "./PA11 48",
+      "input": "",
+      "output": "Test Case 48: Inserting after non-existing item in a list with multiple identical elements, all updated: 10 -> 10 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 49: Insert after last (all identical)",
+      "setup": "",
+      "run": "./PA11 49",
+      "input": "",
+      "output": "Test Case 49: Inserting after the last item in a list with multiple identical elements, all updated: 10 -> 20 -> 10 -> 10 -> NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 50: Remove head repeatedly until empty",
+      "setup": "",
+      "run": "./PA11 50",
+      "input": "",
+      "output": "Test Case 51: Removing head repeatedly until empty: NULL",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    },
+    {
+      "name": "Test 51: Memory leak test (insert and delete)",
+      "setup": "",
+      "run": "valgrind --leak-check=full --error-exitcode=1 ./PA11 51",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 1
+    }
+  ]
+}
